@@ -13,7 +13,7 @@ from zoneinfo import ZoneInfo
 
 OWNER = "work-piece"
 REPO = "WorkPiece"
-TAG = "v1.1"
+TAG = "1.1"
 ASSET_NAME = "work-piece-company-profile.pdf"
 CSV_PATH = Path("data/download_history.csv")
 JST = ZoneInfo("Asia/Tokyo")
